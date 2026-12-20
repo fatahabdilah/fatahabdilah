@@ -1,15 +1,16 @@
 ### Hi, I'm Fatah
 
-Fullstack web developer at **Konten.com** (1M+ registered users) and **Trade With Suli**, both under Orova Group. I build the frontend, the API behind it, and often the UI design too.
+Fullstack developer who designs and builds web applications, from user flows in Figma to the backend.
 
-Most of my work lives in private company repos. What I've been shipping lately:
+Most of my work lives in private company repos. Some things I've built:
 
-- **Konten.com** – content clipping campaign platform
-- **Kelas Clipper** – online class for clippers
-- **Trade With Suli** – web platform
+- **Konten.com** – frontend of a brand and creator marketplace with over 1 million registered users
+- **Kelas Clipper** – online class for clippers, designed in Figma and built from wireframe to launch
+- **Beresin Uang** – personal finance checker, built end to end in 2 weeks with Next.js, Express.js, and PostgreSQL
+- **Trade With Suli** – frontend of the new web platform, including an AI assistant for trading and a community app
 
-**Stack:** Next.js, React, TypeScript, Express.js, Tailwind CSS, Figma
+**Stack:** Next.js, React, TypeScript, Express.js, PostgreSQL, Tailwind CSS, Figma
 
-Still in college at Universitas Pamulang, graduating 2027.
+Informatics Engineering student at Universitas Pamulang (2023–2027).
 
 [LinkedIn](https://www.linkedin.com/in/fatahabdilah)
